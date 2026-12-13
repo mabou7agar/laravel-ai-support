@@ -98,6 +98,46 @@ class MissingOpenAIClient implements ClientContract
         $this->throwMissingKey();
     }
 
+    public function responses(): never
+    {
+        $this->throwMissingKey();
+    }
+
+    public function conversations(): never
+    {
+        $this->throwMissingKey();
+    }
+
+    public function realtime(): never
+    {
+        $this->throwMissingKey();
+    }
+
+    public function containers(): never
+    {
+        $this->throwMissingKey();
+    }
+
+    public function skills(): never
+    {
+        $this->throwMissingKey();
+    }
+
+    public function agents(): never
+    {
+        $this->throwMissingKey();
+    }
+
+    public function vaults(): never
+    {
+        $this->throwMissingKey();
+    }
+
+    public function decisions(): never
+    {
+        $this->throwMissingKey();
+    }
+
     private function throwMissingKey(): never
     {
         throw new \RuntimeException('OpenAI API key is not configured. Please set OPENAI_API_KEY in your .env file before using OpenAI-backed features.');
